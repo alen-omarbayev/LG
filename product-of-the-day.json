@@ -19,14 +19,14 @@
     {
       "day": "tuesday",
       "category": "Стиральные машины",
-      "title": "LG AI DD™ Стиральная машина 9 кг",
-      "model": "F4V5VS9W",
-      "description": "Технология AI DD подбирает оптимальные движения барабана под тип ткани.",
-      "features": "Пар Steam+ убирает 99,9% аллергенов; Инверторный мотор с гарантией 10 лет; Управление через LG ThinQ",
-      "image": "/images/products/f4v5vs9w.webp",
-      "price": "329990",
-      "oldPrice": "389990",
-      "link": "/kz/washing-machines/",
+      "title": "Стиральная машина LG 8 кг AI DD™ | Steam™ | ThinQ™",
+      "model": "F2V5PS2S",
+      "description": "Стиральная машина с искусственным интеллектом: AI DD™ определяет тип ткани и подбирает оптимальные движения барабана.",
+      "features": "AI DD™ — бережная стирка с искусственным интеллектом; Steam™ — удаление аллергенов паром; ThinQ™ — управление со смартфона; Размеры 600×850×475 мм",
+      "image": "https://www.lg.com/content/dam/channel/wcms/kz/wm-dryer-lg-styler/wm-pdp/f2v5ps2s-aptpcom/f2v5ps2s-gallery/1044/01_Vivace_V500_8kg_Platinum_F2V5PYP2P_F2V5PS2S_AK_Front_slim.png?w=800",
+      "price": "279990",
+      "oldPrice": "289990",
+      "link": "https://www.lg.com/kz/laundry/washing-machines/f2v5ps2s/",
       "cta": "Купить"
     },
     {
