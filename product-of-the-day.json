@@ -14,7 +14,8 @@
       "price": "899990",
       "oldPrice": "1099990",
       "link": "/kz/tvs/oled-tvs/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     },
     {
       "day": "tuesday",
@@ -26,8 +27,9 @@
       "image": "https://www.lg.com/content/dam/channel/wcms/kz/wm-dryer-lg-styler/wm-pdp/f2v5ps2s-aptpcom/f2v5ps2s-gallery/1044/01_Vivace_V500_8kg_Platinum_F2V5PYP2P_F2V5PS2S_AK_Front_slim.png?w=800",
       "price": "279990",
       "oldPrice": "289990",
+      "clubPrice": "274390",
       "link": "https://www.lg.com/kz/laundry/washing-machines/f2v5ps2s/",
-      "cta": "Купить"
+      "cta": "Купить сейчас"
     },
     {
       "day": "wednesday",
@@ -40,7 +42,8 @@
       "price": "1149990",
       "oldPrice": "1299990",
       "link": "/kz/refrigerators/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     },
     {
       "day": "thursday",
@@ -53,7 +56,8 @@
       "price": "269990",
       "oldPrice": "319990",
       "link": "/kz/vacuum-cleaners/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     },
     {
       "day": "friday",
@@ -66,7 +70,8 @@
       "price": "599990",
       "oldPrice": "699990",
       "link": "/kz/styler/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     },
     {
       "day": "saturday",
@@ -79,7 +84,8 @@
       "price": "49990",
       "oldPrice": "59990",
       "link": "/kz/audio/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     },
     {
       "day": "sunday",
@@ -92,7 +98,8 @@
       "price": "799990",
       "oldPrice": "",
       "link": "/kz/laptops/",
-      "cta": "Купить"
+      "cta": "Купить сейчас",
+      "clubPrice": ""
     }
   ],
   ":type": "sheet"
