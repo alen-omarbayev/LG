@@ -1,0 +1,99 @@
+{
+  "total": 7,
+  "offset": 0,
+  "limit": 7,
+  "data": [
+    {
+      "day": "monday",
+      "category": "Телевизоры",
+      "title": "LG OLED evo C4 65\"",
+      "model": "OLED65C46LA",
+      "description": "Самосветящиеся пиксели, идеальный чёрный и процессор α9 Gen7 AI для кино и игр.",
+      "features": "4K 120 Гц; Dolby Vision и Dolby Atmos; webOS с AI-подбором контента",
+      "image": "/images/products/oled65c4.webp",
+      "price": "899990",
+      "oldPrice": "1099990",
+      "link": "/kz/tvs/oled-tvs/",
+      "cta": "Купить"
+    },
+    {
+      "day": "tuesday",
+      "category": "Стиральные машины",
+      "title": "LG AI DD™ Стиральная машина 9 кг",
+      "model": "F4V5VS9W",
+      "description": "Технология AI DD подбирает оптимальные движения барабана под тип ткани.",
+      "features": "Пар Steam+ убирает 99,9% аллергенов; Инверторный мотор с гарантией 10 лет; Управление через LG ThinQ",
+      "image": "/images/products/f4v5vs9w.webp",
+      "price": "329990",
+      "oldPrice": "389990",
+      "link": "/kz/washing-machines/",
+      "cta": "Купить"
+    },
+    {
+      "day": "wednesday",
+      "category": "Холодильники",
+      "title": "LG InstaView Door-in-Door™",
+      "model": "GC-X257CQES",
+      "description": "Постучите дважды по стеклу — и увидите содержимое, не открывая дверцу.",
+      "features": "Total No Frost; Линейный инверторный компрессор; Объём 635 л",
+      "image": "/images/products/gc-x257cqes.webp",
+      "price": "1149990",
+      "oldPrice": "1299990",
+      "link": "/kz/refrigerators/",
+      "cta": "Купить"
+    },
+    {
+      "day": "thursday",
+      "category": "Пылесосы",
+      "title": "LG CordZero™ A9 Kompressor",
+      "model": "A9K-ULTRA",
+      "description": "Беспроводной пылесос с технологией Kompressor™ и станцией самоочистки.",
+      "features": "До 120 минут работы; Сменные аккумуляторы; Многоуровневая фильтрация",
+      "image": "/images/products/a9k-ultra.webp",
+      "price": "269990",
+      "oldPrice": "319990",
+      "link": "/kz/vacuum-cleaners/",
+      "cta": "Купить"
+    },
+    {
+      "day": "friday",
+      "category": "Уход за одеждой",
+      "title": "LG Styler",
+      "model": "S3MFC",
+      "description": "Паровой шкаф освежает одежду, убирает складки и неприятные запахи.",
+      "features": "Технология TrueSteam™; Движущиеся плечики; Режим ухода за брюками",
+      "image": "/images/products/s3mfc.webp",
+      "price": "599990",
+      "oldPrice": "699990",
+      "link": "/kz/styler/",
+      "cta": "Купить"
+    },
+    {
+      "day": "saturday",
+      "category": "Аудио",
+      "title": "LG xboom Grab",
+      "model": "XG2TBK",
+      "description": "Компактная портативная колонка с мощным звуком для любых приключений.",
+      "features": "Защита IP67; До 20 часов работы; Звук, настроенный will.i.am",
+      "image": "/images/products/xg2tbk.webp",
+      "price": "49990",
+      "oldPrice": "59990",
+      "link": "/kz/audio/",
+      "cta": "Купить"
+    },
+    {
+      "day": "sunday",
+      "category": "Ноутбуки",
+      "title": "LG gram 16",
+      "model": "16Z90S",
+      "description": "Ультралёгкий 16-дюймовый ноутбук весом всего 1,19 кг.",
+      "features": "Intel® Core™ Ultra; Дисплей WQXGA, 100% DCI-P3; Автономность до 22 часов",
+      "image": "/images/products/16z90s.webp",
+      "price": "799990",
+      "oldPrice": "",
+      "link": "/kz/laptops/",
+      "cta": "Купить"
+    }
+  ],
+  ":type": "sheet"
+}
